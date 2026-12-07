@@ -1,0 +1,6 @@
+step,rule,patients
+1,Type 2 diabetes (majority rule),3281
+2,At least one metformin or insulin fill,1791
+3,Index date Sep 2015 - Mar 2022,1194
+4,Continuous Part D enrollment (-6 to +11 months),760
+5,Single starting drug (metformin or insulin),754
