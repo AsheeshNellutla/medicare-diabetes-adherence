@@ -67,8 +67,9 @@ The `attrition` table records each cohort rule and how many patients remained af
 ## Repository structure
 
 ```
+├── sql/                   # cohort, drug mapping, and outcome queries
 ├── notebooks/
-│   ├── Analysis.ipynb     # full pipeline: cohort, drug mapping, outcomes (SQL via DuckDB)
+│   ├── Analysis.ipynb     # analysis and results
 │   └── rxnav_lookup.py    # RxNav API lookups for discontinued NDCs
 ├── outputs/               # charts and summary tables
 ├── data/                  # not tracked; see Reproducing
